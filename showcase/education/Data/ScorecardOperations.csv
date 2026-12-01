@@ -1,0 +1,4 @@
+Metric,Actual,Target,Previous,Owner,Category,Unit,Period,Description,MetricDisplay
+Completion rate,93.9152,95.0,94.1441,Academic Planning,Operations,%,2026-09,Volume-weighted pass rate,Completion rate (%)
+Duration SLA attainment,50.0,85.0,62.5,Academic Planning,Operations,%,2026-09,Share of rows meeting advising wait hours SLA of 2.3 hours,Duration SLA attainment (%)
+Review-free activity,79.8611,90.0,72.9167,Academic Planning,Operations,%,2026-09,Share of activity rows cleared without review,Review-free activity (%)

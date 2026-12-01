@@ -1,0 +1,4 @@
+Metric,Actual,Target,Previous,Owner,Category,Unit,Period,Description,MetricDisplay
+Active entities,36.0,36.0,36.0,Academic Planning,Portfolio,entities,2026-09,Entities with activity,Active entities (entities)
+Enrollments,27610.0,26870.48,25837.0,Academic Planning,Portfolio,units,2026-09,Total activity volume,Enrollments (units)
+Value per unit,307.3745,305.9347,306.0553,Academic Planning,Portfolio,USD,2026-09,Value divided by volume,Value per unit (USD)

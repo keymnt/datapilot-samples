@@ -1,0 +1,4 @@
+Metric,Actual,Target,Previous,Owner,Category,Unit,Period,Description,MetricDisplay
+Contribution to plan,103.902,100.0,103.5049,Customer Success,Plan,%,2026-09,Contribution divided by planned contribution,Contribution to plan (%)
+Plan attainment,99.5535,100.0,101.4675,Customer Success,Plan,%,2026-09,Actual divided by approved plan,Plan attainment (%)
+Value per cost dollar,1.55,1.55,1.531,Customer Success,Plan,x,2026-09,Operating value divided by cost,Value per cost dollar (x)

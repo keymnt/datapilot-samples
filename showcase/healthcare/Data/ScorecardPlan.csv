@@ -1,0 +1,4 @@
+Metric,Actual,Target,Previous,Owner,Category,Unit,Period,Description,MetricDisplay
+Contribution to plan,104.0413,100.0,106.8502,Care Operations,Plan,%,2026-09,Contribution divided by planned contribution,Contribution to plan (%)
+Plan attainment,102.0837,100.0,100.8924,Care Operations,Plan,%,2026-09,Actual divided by approved plan,Plan attainment (%)
+Value per cost dollar,1.5303,1.55,1.5627,Care Operations,Plan,x,2026-09,Operating value divided by cost,Value per cost dollar (x)

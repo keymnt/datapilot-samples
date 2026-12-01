@@ -1,0 +1,4 @@
+Metric,Actual,Target,Previous,Owner,Category,Unit,Period,Description,MetricDisplay
+Duration SLA attainment,67.3611,85.0,60.4167,Plant Operations,Operations,%,2026-09,Share of rows meeting cycle hours SLA of 2.3 hours,Duration SLA attainment (%)
+First pass yield,94.1662,95.0,93.9552,Plant Operations,Operations,%,2026-09,Volume-weighted pass rate,First pass yield (%)
+Review-free activity,72.9167,90.0,73.6111,Plant Operations,Operations,%,2026-09,Share of activity rows cleared without review,Review-free activity (%)

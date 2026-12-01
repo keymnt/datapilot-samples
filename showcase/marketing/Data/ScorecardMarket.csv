@@ -1,0 +1,4 @@
+Metric,Actual,Target,Previous,Owner,Category,Unit,Period,Description,MetricDisplay
+Active cities,12.0,12.0,12.0,Demand Generation,Market,cities,2026-09,Cities with activity,Active cities (cities)
+West market value,1290207.27,1200008.7792,1267403.74,Demand Generation,Market,USD,2026-09,Value for West region,West market value (USD)
+West share,29.41,27.0,29.3892,Demand Generation,Market,%,2026-09,West value divided by all-market value,West share (%)

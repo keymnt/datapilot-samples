@@ -1,0 +1,4 @@
+Metric,Actual,Target,Previous,Owner,Category,Unit,Period,Description,MetricDisplay
+Duration SLA attainment,63.8889,85.0,67.3611,Care Operations,Operations,%,2026-09,Share of rows meeting patient wait hours SLA of 2.3 hours,Duration SLA attainment (%)
+On-time visit rate,94.2485,95.0,94.3399,Care Operations,Operations,%,2026-09,Volume-weighted pass rate,On-time visit rate (%)
+Review-free activity,77.7778,90.0,73.6111,Care Operations,Operations,%,2026-09,Share of activity rows cleared without review,Review-free activity (%)

@@ -1,0 +1,4 @@
+Metric,Actual,Target,Previous,Owner,Category,Unit,Period,Description,MetricDisplay
+Gross contribution,811234.1,772603.8144,791479.47,Generation Operations,Executive,USD,2026-09,Value less transaction cost,Gross contribution (USD)
+Gross contribution rate,35.4699,34.0,35.6426,Generation Operations,Executive,%,2026-09,Contribution divided by value,Gross contribution rate (%)
+Settlement revenue,2287107.53,2272364.16,2220601.26,Generation Operations,Executive,USD,2026-09,Sum of recorded financial value,Settlement revenue (USD)

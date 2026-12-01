@@ -1,0 +1,4 @@
+Metric,Actual,Target,Previous,Owner,Category,Unit,Period,Description,MetricDisplay
+Active cities,12.0,12.0,12.0,Network Operations,Market,cities,2026-09,Cities with activity,Active cities (cities)
+West market value,974012.97,875194.3728,912208.37,Network Operations,Market,USD,2026-09,Value for West region,West market value (USD)
+West share,29.3613,27.0,28.5614,Network Operations,Market,%,2026-09,West value divided by all-market value,West share (%)

@@ -1,0 +1,4 @@
+Metric,Actual,Target,Previous,Owner,Category,Unit,Period,Description,MetricDisplay
+Active cities,12.0,12.0,12.0,Customer Success,Market,cities,2026-09,Cities with activity,Active cities (cities)
+West market value,2964309.73,2797012.944,2994166.35,Customer Success,Market,USD,2026-09,Value for West region,West market value (USD)
+West share,28.7433,27.0,29.5931,Customer Success,Market,%,2026-09,West value divided by all-market value,West share (%)

@@ -1,0 +1,4 @@
+Metric,Actual,Target,Previous,Owner,Category,Unit,Period,Description,MetricDisplay
+Gross contribution,3019340.4,2795007.9168,2781130.92,Academic Planning,Executive,USD,2026-09,Value less transaction cost,Gross contribution (USD)
+Gross contribution rate,35.5777,34.0,35.1706,Academic Planning,Executive,%,2026-09,Contribution divided by value,Gross contribution rate (%)
+Tuition value,8486610.16,8220611.52,7907551.36,Academic Planning,Executive,USD,2026-09,Sum of recorded financial value,Tuition value (USD)

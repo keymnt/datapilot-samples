@@ -1,0 +1,4 @@
+Metric,Actual,Target,Previous,Owner,Category,Unit,Period,Description,MetricDisplay
+Duration SLA attainment,58.3333,85.0,54.8611,Demand Generation,Operations,%,2026-09,Share of rows meeting response hours SLA of 2.3 hours,Duration SLA attainment (%)
+Qualified conversion rate,93.9609,95.0,93.8704,Demand Generation,Operations,%,2026-09,Volume-weighted pass rate,Qualified conversion rate (%)
+Review-free activity,69.4444,90.0,72.2222,Demand Generation,Operations,%,2026-09,Share of activity rows cleared without review,Review-free activity (%)

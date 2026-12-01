@@ -1,0 +1,4 @@
+Metric,Actual,Target,Previous,Owner,Category,Unit,Period,Description,MetricDisplay
+Active cities,12.0,12.0,12.0,Financial Planning,Market,cities,2026-09,Cities with activity,Active cities (cities)
+West market value,2614640.2,2390994.936,2481079.14,Financial Planning,Market,USD,2026-09,Value for West region,West market value (USD)
+West share,29.395,27.0,28.8273,Financial Planning,Market,%,2026-09,West value divided by all-market value,West share (%)

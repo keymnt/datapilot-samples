@@ -1,0 +1,4 @@
+Metric,Actual,Target,Previous,Owner,Category,Unit,Period,Description,MetricDisplay
+Active cities,12.0,12.0,12.0,Academic Planning,Market,cities,2026-09,Cities with activity,Active cities (cities)
+West market value,2447927.18,2219565.1104,2274917.39,Academic Planning,Market,USD,2026-09,Value for West region,West market value (USD)
+West share,28.8446,27.0,28.7689,Academic Planning,Market,%,2026-09,West value divided by all-market value,West share (%)

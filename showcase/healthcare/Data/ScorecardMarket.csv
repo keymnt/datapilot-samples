@@ -1,0 +1,4 @@
+Metric,Actual,Target,Previous,Owner,Category,Unit,Period,Description,MetricDisplay
+Active cities,12.0,12.0,12.0,Care Operations,Market,cities,2026-09,Cities with activity,Active cities (cities)
+West market value,2126613.25,1903773.3264,2012041.87,Care Operations,Market,USD,2026-09,Value for West region,West market value (USD)
+West share,29.5448,27.0,29.3833,Care Operations,Market,%,2026-09,West value divided by all-market value,West share (%)

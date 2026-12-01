@@ -1,0 +1,19 @@
+{
+  "BaseFacts": 3024,
+  "EntityCatalog": 36,
+  "ScorecardMetrics": 15,
+  "ScorecardExecutive": 3,
+  "ScorecardMarket": 3,
+  "ScorecardPortfolio": 3,
+  "ScorecardOperations": 3,
+  "ScorecardPlan": 3,
+  "assets": {
+    "DataSources": 1,
+    "DataSets": 9,
+    "Reports": 5,
+    "Pivots": 5,
+    "Scorecards": 5,
+    "Dashboards": 6
+  },
+  "RegionTotals": 4
+}

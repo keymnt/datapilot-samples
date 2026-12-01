@@ -1,0 +1,4 @@
+Metric,Actual,Target,Previous,Owner,Category,Unit,Period,Description,MetricDisplay
+Gross contribution,3659599.4,3522164.448,3509113.73,Customer Success,Executive,USD,2026-09,Value less transaction cost,Gross contribution (USD)
+Gross contribution rate,35.4851,34.0,34.6827,Customer Success,Executive,%,2026-09,Contribution divided by value,Gross contribution rate (%)
+Subscription revenue,10313048.99,10359307.2,10117769.02,Customer Success,Executive,USD,2026-09,Sum of recorded financial value,Subscription revenue (USD)

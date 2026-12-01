@@ -1,0 +1,4 @@
+Metric,Actual,Target,Previous,Owner,Category,Unit,Period,Description,MetricDisplay
+Active entities,36.0,36.0,36.0,Network Operations,Portfolio,entities,2026-09,Entities with activity,Active entities (entities)
+Connections,27350.0,27685.84,26621.0,Network Operations,Portfolio,units,2026-09,Total activity volume,Connections (units)
+Value per unit,121.292,117.0801,119.9749,Network Operations,Portfolio,USD,2026-09,Value divided by volume,Value per unit (USD)

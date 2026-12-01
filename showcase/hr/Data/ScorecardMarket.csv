@@ -1,0 +1,4 @@
+Metric,Actual,Target,Previous,Owner,Category,Unit,Period,Description,MetricDisplay
+Active cities,12.0,12.0,12.0,People Operations,Market,cities,2026-09,Cities with activity,Active cities (cities)
+West market value,412875.72,378950.1408,403602.92,People Operations,Market,USD,2026-09,Value for West region,West market value (USD)
+West share,29.3034,27.0,29.5454,People Operations,Market,%,2026-09,West value divided by all-market value,West share (%)

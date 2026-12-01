@@ -1,0 +1,4 @@
+Metric,Actual,Target,Previous,Owner,Category,Unit,Period,Description,MetricDisplay
+Active cities,12.0,12.0,12.0,Generation Operations,Market,cities,2026-09,Cities with activity,Active cities (cities)
+West market value,646440.9,613538.3232,634801.44,Generation Operations,Market,USD,2026-09,Value for West region,West market value (USD)
+West share,28.2646,27.0,28.5869,Generation Operations,Market,%,2026-09,West value divided by all-market value,West share (%)

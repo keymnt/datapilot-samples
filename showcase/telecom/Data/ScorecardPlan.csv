@@ -1,0 +1,4 @@
+Metric,Actual,Target,Previous,Owner,Category,Unit,Period,Description,MetricDisplay
+Contribution to plan,103.4993,100.0,104.6416,Network Operations,Plan,%,2026-09,Contribution divided by planned contribution,Contribution to plan (%)
+Plan attainment,102.3408,100.0,102.3639,Network Operations,Plan,%,2026-09,Actual divided by approved plan,Plan attainment (%)
+Value per cost dollar,1.524,1.55,1.5327,Network Operations,Plan,x,2026-09,Operating value divided by cost,Value per cost dollar (x)

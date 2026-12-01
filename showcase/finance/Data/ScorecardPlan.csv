@@ -1,0 +1,4 @@
+Metric,Actual,Target,Previous,Owner,Category,Unit,Period,Description,MetricDisplay
+Contribution to plan,108.5084,100.0,108.0894,Financial Planning,Plan,%,2026-09,Contribution divided by planned contribution,Contribution to plan (%)
+Plan attainment,100.4438,100.0,100.9706,Financial Planning,Plan,%,2026-09,Actual divided by approved plan,Plan attainment (%)
+Value per cost dollar,1.5805,1.55,1.5723,Financial Planning,Plan,x,2026-09,Operating value divided by cost,Value per cost dollar (x)

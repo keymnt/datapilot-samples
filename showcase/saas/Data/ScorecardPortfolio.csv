@@ -1,0 +1,4 @@
+Metric,Actual,Target,Previous,Owner,Category,Unit,Period,Description,MetricDisplay
+Active entities,36.0,36.0,36.0,Customer Success,Portfolio,entities,2026-09,Entities with activity,Active entities (entities)
+Active subscriptions,26596.0,27157.52,26113.0,Customer Success,Portfolio,units,2026-09,Total activity volume,Active subscriptions (units)
+Value per unit,387.7669,381.4526,387.461,Customer Success,Portfolio,USD,2026-09,Value divided by volume,Value per unit (USD)

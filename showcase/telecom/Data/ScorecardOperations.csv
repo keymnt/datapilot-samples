@@ -1,0 +1,4 @@
+Metric,Actual,Target,Previous,Owner,Category,Unit,Period,Description,MetricDisplay
+Duration SLA attainment,62.5,85.0,56.9444,Network Operations,Operations,%,2026-09,Share of rows meeting repair hours SLA of 2.3 hours,Duration SLA attainment (%)
+Review-free activity,74.3056,90.0,70.8333,Network Operations,Operations,%,2026-09,Share of activity rows cleared without review,Review-free activity (%)
+Service availability,94.6508,95.0,94.2902,Network Operations,Operations,%,2026-09,Volume-weighted pass rate,Service availability (%)

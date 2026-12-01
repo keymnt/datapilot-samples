@@ -1,0 +1,4 @@
+Metric,Actual,Target,Previous,Owner,Category,Unit,Period,Description,MetricDisplay
+Duration SLA attainment,63.1944,85.0,63.8889,Trading,Operations,%,2026-09,Share of rows meeting fulfillment hours SLA of 2.3 hours,Duration SLA attainment (%)
+Fulfillment rate,94.5213,95.0,94.8804,Trading,Operations,%,2026-09,Volume-weighted pass rate,Fulfillment rate (%)
+Review-free activity,75.0,90.0,71.5278,Trading,Operations,%,2026-09,Share of activity rows cleared without review,Review-free activity (%)

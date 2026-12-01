@@ -1,0 +1,4 @@
+Metric,Actual,Target,Previous,Owner,Category,Unit,Period,Description,MetricDisplay
+Active entities,36.0,36.0,36.0,People Operations,Portfolio,entities,2026-09,Entities with activity,Active entities (entities)
+Staffed hours,27071.0,27254.24,26206.0,People Operations,Portfolio,units,2026-09,Total activity volume,Staffed hours (units)
+Value per unit,52.0472,51.4973,52.1272,People Operations,Portfolio,USD,2026-09,Value divided by volume,Value per unit (USD)

@@ -1,0 +1,4 @@
+Metric,Actual,Target,Previous,Owner,Category,Unit,Period,Description,MetricDisplay
+Active cities,12.0,12.0,12.0,Plant Operations,Market,cities,2026-09,Cities with activity,Active cities (cities)
+West market value,1752985.09,1569936.2976,1683157.35,Plant Operations,Market,USD,2026-09,Value for West region,West market value (USD)
+West share,29.8276,27.0,29.7579,Plant Operations,Market,%,2026-09,West value divided by all-market value,West share (%)

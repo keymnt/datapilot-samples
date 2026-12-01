@@ -1,0 +1,4 @@
+Metric,Actual,Target,Previous,Owner,Category,Unit,Period,Description,MetricDisplay
+Active entities,36.0,36.0,36.0,Care Operations,Portfolio,entities,2026-09,Entities with activity,Active entities (entities)
+Value per unit,261.686,259.813,262.4095,Care Operations,Portfolio,USD,2026-09,Value divided by volume,Value per unit (USD)
+Visits,27506.0,27138.8,26095.0,Care Operations,Portfolio,units,2026-09,Total activity volume,Visits (units)

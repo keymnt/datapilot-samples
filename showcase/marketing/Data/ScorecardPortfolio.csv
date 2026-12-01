@@ -1,0 +1,4 @@
+Metric,Actual,Target,Previous,Owner,Category,Unit,Period,Description,MetricDisplay
+Active entities,36.0,36.0,36.0,Demand Generation,Portfolio,entities,2026-09,Entities with activity,Active entities (entities)
+Conversions,26610.0,27045.2,26005.0,Demand Generation,Portfolio,units,2026-09,Total activity volume,Conversions (units)
+Value per unit,164.8617,164.3351,165.8328,Demand Generation,Portfolio,USD,2026-09,Value divided by volume,Value per unit (USD)

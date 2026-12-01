@@ -1,0 +1,4 @@
+Metric,Actual,Target,Previous,Owner,Category,Unit,Period,Description,MetricDisplay
+Contribution to plan,108.0262,100.0,103.374,Academic Planning,Plan,%,2026-09,Contribution divided by planned contribution,Contribution to plan (%)
+Plan attainment,103.2358,100.0,99.9335,Academic Planning,Plan,%,2026-09,Actual divided by approved plan,Plan attainment (%)
+Value per cost dollar,1.5523,1.55,1.5425,Academic Planning,Plan,x,2026-09,Operating value divided by cost,Value per cost dollar (x)

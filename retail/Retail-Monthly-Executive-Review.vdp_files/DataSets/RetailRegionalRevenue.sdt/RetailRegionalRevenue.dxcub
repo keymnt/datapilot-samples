@@ -1,0 +1,11 @@
+﻿<DxCube>
+	<CatalogMap>
+		<Catalog FileName="RetailRegionalRevenue_20261119_214356" LastAccess="2026/11/19 14:01:12">
+			<SchemaInfo LastProcessed="2026/11/19 13:43:58" ProcessVersion="1" ProcessState="1101"/>
+			<SchemaInfoList>
+				<DimSchemaInfo Name="Period" LastProcessed="2026/11/19 13:43:57" ProcessVersion="2" ProcessState="0011"/>
+				<DimSchemaInfo Name="Region" LastProcessed="2026/11/19 13:43:57" ProcessVersion="2" ProcessState="0011"/>
+			</SchemaInfoList>
+		</Catalog>
+	</CatalogMap>
+</DxCube>

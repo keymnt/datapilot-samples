@@ -1,0 +1,4 @@
+Metric,Actual,Target,Previous,Owner,Category,Unit,Period,Description,MetricDisplay
+Duration SLA attainment,55.5556,85.0,61.1111,Customer Success,Operations,%,2026-09,Share of rows meeting support resolution hours SLA of 2.3 hours,Duration SLA attainment (%)
+Review-free activity,76.3889,90.0,80.5556,Customer Success,Operations,%,2026-09,Share of activity rows cleared without review,Review-free activity (%)
+Service level,94.33,95.0,94.7383,Customer Success,Operations,%,2026-09,Volume-weighted pass rate,Service level (%)

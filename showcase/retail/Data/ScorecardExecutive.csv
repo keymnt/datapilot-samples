@@ -1,0 +1,4 @@
+Metric,Actual,Target,Previous,Owner,Category,Unit,Period,Description,MetricDisplay
+Gross contribution,1070952.03,999840.2304,976575.48,Trading,Executive,USD,2026-09,Value less transaction cost,Gross contribution (USD)
+Gross contribution rate,36.1751,34.0,35.0532,Trading,Executive,%,2026-09,Contribution divided by value,Gross contribution rate (%)
+Net sales,2960464.33,2940706.56,2785978.8,Trading,Executive,USD,2026-09,Sum of recorded financial value,Net sales (USD)

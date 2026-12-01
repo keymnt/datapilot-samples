@@ -1,0 +1,4 @@
+Metric,Actual,Target,Previous,Owner,Category,Unit,Period,Description,MetricDisplay
+Gross contribution,3267059.57,3010882.512,3132592.96,Financial Planning,Executive,USD,2026-09,Value less transaction cost,Gross contribution (USD)
+Gross contribution rate,36.7298,34.0,36.3971,Financial Planning,Executive,%,2026-09,Contribution divided by value,Gross contribution rate (%)
+Operating income,8894838.88,8855536.8,8606699.18,Financial Planning,Executive,USD,2026-09,Sum of recorded financial value,Operating income (USD)

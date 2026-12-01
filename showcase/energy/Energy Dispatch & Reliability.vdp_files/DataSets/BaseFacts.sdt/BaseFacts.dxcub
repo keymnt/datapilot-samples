@@ -1,0 +1,17 @@
+﻿<DxCube>
+	<CatalogMap>
+		<Catalog FileName="BaseFacts_20261119_234727" LastAccess="2026/11/19 17:41:21">
+			<SchemaInfo LastProcessed="2026/11/19 15:47:29" ProcessVersion="1" ProcessState="1101"/>
+			<SchemaInfoList>
+				<DimSchemaInfo Name="Category" LastProcessed="2026/11/19 15:47:28" ProcessVersion="1" ProcessState="0011"/>
+				<DimSchemaInfo Name="Channel" LastProcessed="2026/11/19 15:47:28" ProcessVersion="1" ProcessState="0011"/>
+				<DimSchemaInfo Name="City" LastProcessed="2026/11/19 15:47:28" ProcessVersion="1" ProcessState="0011"/>
+				<DimSchemaInfo Name="Month" LastProcessed="2026/11/19 15:47:28" ProcessVersion="1" ProcessState="0011"/>
+				<DimSchemaInfo Name="Quarter" LastProcessed="2026/11/19 15:47:28" ProcessVersion="1" ProcessState="0011"/>
+				<DimSchemaInfo Name="Region" LastProcessed="2026/11/19 15:47:28" ProcessVersion="1" ProcessState="0011"/>
+				<DimSchemaInfo Name="Segment" LastProcessed="2026/11/19 15:47:28" ProcessVersion="1" ProcessState="0011"/>
+				<DimSchemaInfo Name="Year" LastProcessed="2026/11/19 15:47:28" ProcessVersion="1" ProcessState="0011"/>
+			</SchemaInfoList>
+		</Catalog>
+	</CatalogMap>
+</DxCube>

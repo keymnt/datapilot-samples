@@ -1,0 +1,4 @@
+Metric,Actual,Target,Previous,Owner,Category,Unit,Period,Description,MetricDisplay
+Active entities,36.0,36.0,36.0,Generation Operations,Portfolio,entities,2026-09,Entities with activity,Active entities (entities)
+Megawatt-hours,26972.0,27303.12,26253.0,Generation Operations,Portfolio,units,2026-09,Total activity volume,Megawatt-hours (units)
+Value per unit,84.7956,83.2273,84.5847,Generation Operations,Portfolio,USD,2026-09,Value divided by volume,Value per unit (USD)

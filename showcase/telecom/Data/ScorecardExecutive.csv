@@ -1,0 +1,4 @@
+Metric,Actual,Target,Previous,Owner,Category,Unit,Period,Description,MetricDisplay
+Gross contribution,1140662.04,1102096.6176,1110071.61,Network Operations,Executive,USD,2026-09,Value less transaction cost,Gross contribution (USD)
+Gross contribution rate,34.3849,34.0,34.7565,Network Operations,Executive,%,2026-09,Contribution divided by value,Gross contribution rate (%)
+Service revenue,3317336.16,3241460.64,3193850.77,Network Operations,Executive,USD,2026-09,Sum of recorded financial value,Service revenue (USD)
